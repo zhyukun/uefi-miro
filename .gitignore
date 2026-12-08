@@ -1,0 +1,13 @@
+__pycache__/
+*.bak
+*.unixnubak
+*.diagbak
+Build/
+Conf/
+*.img
+Build*.txt
+
+# vendor-derived blobs: supply these locally (see README), never commit them
+Resources/DTBs/*.dtb
+Platforms/Xiaomi/miroPkg/FdtBlob/*.dtb
+Platforms/Xiaomi/miroPkg/RawFiles/*.xml

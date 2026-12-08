@@ -1,0 +1,4 @@
+Merged device tree for REDMI K80 Pro (miro, SM8750):
+base DT from the phone vendor_boot_a dtb section (Sun Alt. Thermal Profile v2, 8 candidates)
+overlaid with the phone dtbo_a overlay, merged via dt-overlay fdtoverlay.
+Extracted from miro-ota_full-OS4.0.3.0.XOMCNXM-user-17.0 images (dtbo.img / vendor_boot.img).

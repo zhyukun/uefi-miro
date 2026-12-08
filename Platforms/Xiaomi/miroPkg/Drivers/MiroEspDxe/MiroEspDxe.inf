@@ -1,0 +1,38 @@
+## @file
+#  Publishes the FAT image stored in the firmware volume as a read-only block
+#  device (a RAM "ESP") so UniXNU can read its unixnu.toml without touching UFS.
+#
+#  Copyright (c) 2026 Project Silicium contributors. SPDX-License-Identifier: BSD-2-Clause-Patent
+##
+
+[Defines]
+  INF_VERSION                    = 0x00010005
+  BASE_NAME                      = MiroEspDxe
+  FILE_GUID                      = 5A0C71D3-8B24-4E6F-9C57-1D2A3B4E5F60
+  MODULE_TYPE                    = DXE_DRIVER
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = MiroEspDxeEntry
+
+[Sources]
+  MiroEspDxe.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+
+[LibraryClasses]
+  UefiDriverEntryPoint
+  UefiBootServicesTableLib
+  UefiLib
+  BaseLib
+  BaseMemoryLib
+  MemoryAllocationLib
+  DebugLib
+  DxeServicesLib
+
+[Protocols]
+  gEfiBlockIoProtocolGuid
+  gEfiDevicePathProtocolGuid
+
+[Depex]
+  TRUE
